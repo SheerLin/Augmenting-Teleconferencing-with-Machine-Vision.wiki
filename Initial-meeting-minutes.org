@@ -2,9 +2,9 @@ Major topics covered in the initial meeting:
 1. Introduction of each members
 2. Introduction of the project:
     * Challenging in tele-conferencing: (if people do not attend the meeting in person)
-         *The screen does not make best use of the white board
-        ii. Focusing issue: It takes time to focus on the white board. Or it might switch focus among whiteboard and other objects.
-        iii. People might stand in front of the white board
+    1. The screen does not make best use of the white board
+    2. Focusing issue: It takes time to focus on the white board. Or it might switch focus among whiteboard and other objects.
+    3. People might stand in front of the white board
     * To augment teleconferencing in terms of above challenges, we could consider:
 	i. Recognize the white board
 	ii. Zoom in(software/hardware) on the whiteboard and take control of the focusing algorithm
