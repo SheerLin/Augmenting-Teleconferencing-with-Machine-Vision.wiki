@@ -6,10 +6,10 @@ Major topics covered in the initial meeting:
         2. Focusing issue: It takes time to focus on the white board. Or it might switch focus among whiteboard and other objects.
         3. People might stand in front of the white board
     * To augment teleconferencing in terms of above challenges, we could consider:
-	1. Recognize the white board
-	2. Zoom in(software/hardware) on the whiteboard and take control of the focusing algorithm
-	3. People could be go around: remove image of people
-	4. Adjust white balance
+	 1. Recognize the white board
+	 2. Zoom in(software/hardware) on the whiteboard and take control of the focusing algorithm
+	 3. People could be go around: remove image of people
+	 4. Adjust white balance
     * Current resources: several cameras and one GPU.
 3. First week task for student: Brainstorm how to solve these problems 
     * Advanced: Avoid hardware solution(do not move it/zoom it in terms of hardware). Assuming only one camera.
