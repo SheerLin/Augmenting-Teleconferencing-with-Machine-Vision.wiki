@@ -12,7 +12,7 @@ Major topics covered in the initial meeting:
     4. Adjust white balance
   * Current resources: several cameras and one GPU
 3. First week task for student: Brainstorm how to solve these problems 
-  * Advanced: Avoid hardware solution(do not move it/zoom it in terms of hardware). Assuming only one camera.
+  * Advanced: Avoid sophisticated hardware solution. Assuming only one camera.
   * Solution examples:
     1. Integrate multiple frames for higher resolution
     2. Recognize the words on the white board. Redraw the white board and print the recognized words.
@@ -23,4 +23,4 @@ Major topics covered in the initial meeting:
 6. Regular meeting with advisors @Friday 12 - 1pm B23 room 114.
 7. Next meeting:
   * On Wed Sep 4th 11-12pm B23 Room 114.
-  * Let's discuss about: What technologies will be used? What students will need to learn? (Maybe) The result of brand-storm.
+  * Let's discuss about: What technologies will be used? What students will need to learn? (Maybe) The result of brain-storm.
