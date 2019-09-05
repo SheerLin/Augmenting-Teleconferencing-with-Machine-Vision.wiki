@@ -6,7 +6,7 @@
         * Need to consider the situation where presenter intends to use his/her hand to point somewhere 
         * The presenter is right-handed or left-handed
         * How to deal with the situation where the presentation intend to show up in the camera?(Manually/Auto remove person?)
-    5. Adjust contract/white balance, etc.
+    5. Adjust contrast/white balance, etc.
 2. For camera control: 
     * Android? 
     * MBP: X
