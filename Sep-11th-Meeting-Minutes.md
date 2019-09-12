@@ -15,3 +15,4 @@
     1. Statement of work: let's update it and send to advisor for signature
     2. Investigate virtual camera option vs Jitsi open source video conference system.
     3. Data collection or discovery.
+    4. Investigate Whiteboard detection and extraction
