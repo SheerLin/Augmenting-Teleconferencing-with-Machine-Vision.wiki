@@ -19,4 +19,4 @@
 2. Todo - same as our plan
 3. Questions discussed
     1.  Incomplete whiteboard: take the edge of the screen as the edge of the whiteboard.(bonus)
-    2.  Audio and video synchronization
+    2.  Audio and video synchronization: audio comes via a different channel and device. It should be fine if it's less than 1 second off. We should fix by adding some delay if it's not reasonably off.
